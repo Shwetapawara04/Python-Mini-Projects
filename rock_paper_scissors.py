@@ -17,18 +17,16 @@ while True:
     print("Computer chose:", computer)
 
     if user == computer:
-        print("It's a Tie!")
-
-    elif (user == "rock" and computer == "scissors") or \
-         (user == "paper" and computer == "rock") or \
-         (user == "scissors" and computer == "paper"):
-        print("You Win!")
-
+        print("It's a tie!")
+    elif (
+        (user == "rock" and computer == "scissors")
+        or (user == "paper" and computer == "rock")
+        or (user == "scissors" and computer == "paper")
+    ):
+        print("You win!")
     else:
-        print("Computer Wins!")
+        print("You lose!")
 
     play_again = input("Play again? (yes/no): ").lower()
-
     if play_again != "yes":
-        print("Thanks for playing!")
         break
